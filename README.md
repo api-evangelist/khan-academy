@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Khan Academy is a non-profit providing free online educational content. The legacy Khan Academy API (v1) is deprecated/limited and the public api-explorer.khanacademy.org redirects to the main site. Some endpoints under www.khanacademy.org/api/v1/ remain in use for internal apps and historical integrations, but Khan Academy no longer maintains a publicly supported developer program.
+Khan Academy is a global nonprofit organization dedicated to providing a free, world‑class education for anyone, anywhere. Through its online platform, learners of all ages can access thousands of instructional videos, practice exercises, and personalized learning dashboards covering subjects from mathematics and science to humanities and test preparation. While the legacy Khan Academy API (v1) remains partially accessible for historical integrations, the organization does not maintain a publicly supported developer program or guarantee stability of these endpoints. The primary focus remains on delivering educational content directly to users via its website and mobile apps.
 
-**Areas:** EdTech · E-Learning · Non-Profit · K-12
+**Areas:** EdTech · E-Learning · Non-Profit · K-12 · Education
 
 ## Khan Academy on APIs.io
 
@@ -80,17 +80,12 @@ Everything profiled for Khan Academy is published on APIs.io rather than in this
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/khan-academy/](https://apis.io/graphqls/khan-academy/khan-academy-graphql/)
-
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Khan Academy Domain Security](https://apis.io/security/khan-academy/khan-academy-domain-security/)
+- [Khan Academy Trust Center](https://apis.io/security/khan-academy/khan-academy-trust-center/)
 
 #### Plans and pricing (1)
 
@@ -115,21 +110,26 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.khanacademy.org/)
+- [API reference](https://www.khanacademy.org/api/v1/)
+- [Support](https://support.khanacademy.org/hc/articles/50921910588557/)
 - [Blog](https://blog.khanacademy.org/feed/)
+- [Compliance](https://trust.khanacademy.org/)
+- [Terms of service](https://www.khanacademy.org/about/docs/khan-academy-terms-of-service)
+- [Privacy policy](https://www.khanacademy.org/about/privacy-policy)
 - [GitHub](https://github.com/khan)
 
 ## API Evangelist rating
 
-**Kin Score 6.4** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 5.5** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 2.4 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
 **Agent readiness 0.6** — human-only
 
@@ -154,8 +154,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Education & Research
+**Regulatory alignment 0.0** — Education & Research
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/khan-academy/](https://apis.io/providers/khan-academy/).
 
